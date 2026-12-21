@@ -1,54 +1,29 @@
-# JAVA FULLSTACK PROJECT
+# 🎓 Student Management System
 
-## 📌 Overview
+A full-stack web application built with **Java, Spring Boot, and MySQL** to streamline student records, course enrollments, and administrative workflows.
 
-This is a Java Fullstack Web Application built using **Java (Spring Boot)** for the backend and optionally a modern frontend framework (e.g., **React.js**).  
-The purpose of this project is to demonstrate a complete end‑to‑end web application with REST APIs, database operations, and user interface integration.
+## ✨ Key Features
+- **CRUD Operations:** Add, view, update, and delete student profiles and academic details.
+- **RESTful API Architecture:** Clean separation between Controller, Service, and Repository layers.
+- **Database Integration:** Persistent data storage using MySQL and Spring Data JPA / Hibernate.
+- **Input Validation & Exception Handling:** Structured error responses for invalid requests.
 
-## 🛠 Tech Stack
+## 🛠️ Tech Stack
+- **Backend:** Java, Spring Boot, Spring Data JPA, REST APIs
+- **Frontend:** HTML5, CSS3, JavaScript *(update if using React or Thymeleaf)*
+- **Database:** MySQL
+- **Tools:** Maven, Git, Postman
 
-**Backend**
-- Java 17+  
-- Spring Boot  
-- Spring MVC / REST  
-- Spring Data JPA  
-- MySQL (or other SQL database)  
-
-**Frontend**
-> _Specify whichever you use (React / Angular / Thymeleaf / JSP)_  
-- React.js (example)  
-- HTML / CSS  
-- JavaScript  
-
-**Tools**
-- Maven or Gradle  
-- Git & GitHub  
-- Postman (for API testing)
-
-## 🚀 Features
-
-✔ CRUD operations for main entities  
-✔ RESTful API endpoints  
-✔ Database persistence using JPA  
-✔ Optional authentication (JWT / session)  
-✔ Frontend connected to backend APIs  
-
-## 📁 Folder Structure
-
-
-## 🔧 Setup & Installation
-
-### Backend
-
-1. Clone the repository:
+## ⚙️ How to Run Locally
+1. **Clone the repository:**
    ```bash
-   git clone https://github.com/siddhiphatak-boop/JAVA-FULLSTACK-PROJECT.git
-
-   Navigate to backend:
-cd JAVA-FULLSTACK-PROJECT/backend
-
-spring.datasource.url=jdbc:mysql://localhost:3306/yourdb
-spring.datasource.username=root
-spring.datasource.password=yourpassword
-spring.jpa.hibernate.ddl-auto=update
-
+   git clone https://github.com
+   ```
+2. **Configure the database:**
+   - Open `src/main/resources/application.properties`
+   - Update `spring.datasource.username` and `spring.datasource.password` with your local MySQL credentials.
+3. **Run the application:**
+   ```bash
+   mvn spring-boot:run
+   ```
+4. Open your browser or Postman and test at `http://localhost:8080`.
